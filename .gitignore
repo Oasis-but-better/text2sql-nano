@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+*.pt
+data/checkpoints/
+data/raw_pairs/
+logs/
+.DS_Store
+train_corpus.txt
